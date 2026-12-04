@@ -10,7 +10,6 @@
 
 ### 🔭 What I'm working on
 - 📱 A campus app for college students: AI study partner matching, study groups, events, internships and a mentor network
-- 🎮 A small game built using 5 AI tools, one for each stage (planning, art, code, audio, testing)
 
 ### 🌱 What I'm learning
 - Programming and web development
